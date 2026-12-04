@@ -3,7 +3,10 @@ import { FeatureList } from './FeatureList'
 
 export function FeaturesSection() {
   return (
-    <section aria-labelledby="features-section-title" className="features-section">
+    <section
+      aria-labelledby="features-section-title"
+      className="features-section"
+    >
       <SectionHeading
         icon={
           <svg viewBox="0 0 20 20">

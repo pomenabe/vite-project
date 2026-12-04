@@ -1,9 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
 import { popularArticles, recentArticles } from '../article-list/articles'
-import {
-  PopularArticlesIcon,
-  RecentArticlesIcon,
-} from './ArticleSectionIcons'
+import { PopularArticlesIcon, RecentArticlesIcon } from './ArticleSectionIcons'
 import { ArticleSection } from './ArticleSection'
 
 const meta = {
